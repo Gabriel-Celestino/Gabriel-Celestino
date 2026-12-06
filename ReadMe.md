@@ -11,7 +11,7 @@
   <br><br>
   I’m a Trailhead Ranger and Agentblazer Champion, currently completing a degree in Software Engineering at UNIFAE.
 </p>
-###
+
 
 <h2 align="left">Languages and Tools</h2>
 
