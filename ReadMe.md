@@ -2,8 +2,15 @@
 
 ###
 
-<p align="left">I am a Software Engineering student (UNIFAE), where I have the opportunity to explore and improve my skills in the vast world of programming. I started my training in 2023 and I am expected to finish it in 2026.<br><br>I am quick to learn new languages ​​and adapt to any change, ready for any situation. Being optimistic, hard-working and persevering are words that define me!</p>
-
+<p align="left">
+  I work with Salesforce administration and functional solutions, helping businesses improve their sales and service processes through configuration, automation, and support.
+  <br><br>
+  My experience includes Salesforce Flow, user permissions, reports, dashboards, SOQL, and Salesforce CLI. I have worked with Sales Cloud, Service Cloud, Experience Cloud, Salesforce CPQ, Agentforce, and Einstein Bots.
+  <br><br>
+  I also work as a Bitrix24 Implementation Specialist and have experience with Apex, Lightning Web Components, integrations, and software development. I use AI-assisted tools, including Cursor and Claude, to support analysis and maintenance tasks.
+  <br><br>
+  I’m a Trailhead Ranger and Agentblazer Champion, currently completing a degree in Software Engineering at UNIFAE.
+</p>
 ###
 
 <h2 align="left">Languages and Tools</h2>
