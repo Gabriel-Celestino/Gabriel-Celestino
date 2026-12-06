@@ -7,7 +7,7 @@
   <br><br>
   My experience includes Salesforce Flow, user permissions, reports, dashboards, SOQL, and Salesforce CLI. I have worked with Sales Cloud, Service Cloud, Experience Cloud, Salesforce CPQ, Agentforce, and Einstein Bots.
   <br><br>
-  I also work as a Bitrix24 Implementation Specialist and have experience with Apex, Lightning Web Components, integrations, and software development. I use AI-assisted tools, including Cursor and Claude, to support analysis and maintenance tasks.
+  I also work as a Bitrix24 Implementation Specialist and have experience with Apex, Lightning Web Components, integrations, and software development.
   <br><br>
   I’m a Trailhead Ranger and Agentblazer Champion, currently completing a degree in Software Engineering at UNIFAE.
 </p>
